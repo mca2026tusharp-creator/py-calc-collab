@@ -14,3 +14,13 @@ def add(x: Number, y: Number) -> Number:
         20
     """
     return x + y
+
+
+def subtract(x: Number, y: Number) -> Number:
+    """Return the arithmetic difference x - y.
+
+    Example:
+        >>> subtract(15, 6)
+        9
+    """
+    return x - y
