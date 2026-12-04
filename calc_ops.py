@@ -34,3 +34,15 @@ def multiply(x: Number, y: Number) -> Number:
         20
     """
     return x * y
+
+
+def divide(x: Number, y: Number) -> Number:
+    """Return the quotient x / y, raising ValueError if y is zero.
+
+    Example:
+        >>> divide(18, 3)
+        6.0
+    """
+    if y == 0:
+        raise ValueError("Divisor y must not be zero")
+    return x / y
