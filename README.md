@@ -9,3 +9,12 @@ follow Conventional Commits, and integrate changes through peer-reviewed Pull Re
 ```bash
 python3 -m unittest -v
 ```
+
+## Usage Example
+
+```python
+from calc_ops import add, subtract
+
+print(add(12, 8))       # 20
+print(subtract(15, 6))  # 9
+```
